@@ -4,26 +4,26 @@ Aggiornamento automatico delle liste pulite.
 
 ## Badge per ogni lista
 
-![abuseipdb-s100-120d-clean](https://img.shields.io/badge/abuseipdb--s100--120d--clean-353134_IP-blue)
-![abuseipdb-s100-14d-clean](https://img.shields.io/badge/abuseipdb--s100--14d--clean-136381_IP-blue)
-![abuseipdb-s100-180d-clean](https://img.shields.io/badge/abuseipdb--s100--180d--clean-448791_IP-blue)
-![abuseipdb-s100-1d-clean](https://img.shields.io/badge/abuseipdb--s100--1d--clean-89081_IP-blue)
-![abuseipdb-s100-30d-clean](https://img.shields.io/badge/abuseipdb--s100--30d--clean-163363_IP-blue)
-![abuseipdb-s100-365d-clean](https://img.shields.io/badge/abuseipdb--s100--365d--clean-765742_IP-blue)
-![abuseipdb-s100-3d-clean](https://img.shields.io/badge/abuseipdb--s100--3d--clean-96327_IP-blue)
-![abuseipdb-s100-60d-clean](https://img.shields.io/badge/abuseipdb--s100--60d--clean-224027_IP-blue)
-![abuseipdb-s100-7d-clean](https://img.shields.io/badge/abuseipdb--s100--7d--clean-115573_IP-blue)
-![abuseipdb-s100-90d-clean](https://img.shields.io/badge/abuseipdb--s100--90d--clean-296630_IP-blue)
-![bitwire-inbound-clean](https://img.shields.io/badge/bitwire--inbound--clean-3936650_IP-blue)
-![blocklistde-all-clean](https://img.shields.io/badge/blocklistde--all--clean-22472_IP-blue)
+![abuseipdb-s100-120d-clean](https://img.shields.io/badge/abuseipdb--s100--120d--clean-353746_IP-blue)
+![abuseipdb-s100-14d-clean](https://img.shields.io/badge/abuseipdb--s100--14d--clean-137191_IP-blue)
+![abuseipdb-s100-180d-clean](https://img.shields.io/badge/abuseipdb--s100--180d--clean-449372_IP-blue)
+![abuseipdb-s100-1d-clean](https://img.shields.io/badge/abuseipdb--s100--1d--clean-91918_IP-blue)
+![abuseipdb-s100-30d-clean](https://img.shields.io/badge/abuseipdb--s100--30d--clean-164065_IP-blue)
+![abuseipdb-s100-365d-clean](https://img.shields.io/badge/abuseipdb--s100--365d--clean-766302_IP-blue)
+![abuseipdb-s100-3d-clean](https://img.shields.io/badge/abuseipdb--s100--3d--clean-98080_IP-blue)
+![abuseipdb-s100-60d-clean](https://img.shields.io/badge/abuseipdb--s100--60d--clean-224677_IP-blue)
+![abuseipdb-s100-7d-clean](https://img.shields.io/badge/abuseipdb--s100--7d--clean-116614_IP-blue)
+![abuseipdb-s100-90d-clean](https://img.shields.io/badge/abuseipdb--s100--90d--clean-297253_IP-blue)
+![bitwire-inbound-clean](https://img.shields.io/badge/bitwire--inbound--clean-3980563_IP-blue)
+![blocklistde-all-clean](https://img.shields.io/badge/blocklistde--all--clean-21768_IP-blue)
 ![ciarmy-badguys-clean](https://img.shields.io/badge/ciarmy--badguys--clean-15000_IP-blue)
 ![dshield-block-clean](https://img.shields.io/badge/dshield--block--clean-20_IP-blue)
 ![emergingthreats-block-clean](https://img.shields.io/badge/emergingthreats--block--clean-1760_IP-blue)
 ![feodo-block-clean](https://img.shields.io/badge/feodo--block--clean-5_IP-blue)
-![firehol-level1-clean](https://img.shields.io/badge/firehol--level1--clean-4601_IP-blue)
-![firehol-level2-clean](https://img.shields.io/badge/firehol--level2--clean-15341_IP-blue)
-![firehol-level3-clean](https://img.shields.io/badge/firehol--level3--clean-13072_IP-blue)
-![firehol-level4-clean](https://img.shields.io/badge/firehol--level4--clean-163865_IP-blue)
+![firehol-level1-clean](https://img.shields.io/badge/firehol--level1--clean-4600_IP-blue)
+![firehol-level2-clean](https://img.shields.io/badge/firehol--level2--clean-15179_IP-blue)
+![firehol-level3-clean](https://img.shields.io/badge/firehol--level3--clean-13613_IP-blue)
+![firehol-level4-clean](https://img.shields.io/badge/firehol--level4--clean-163812_IP-blue)
 ![myipms-blacklist-clean](https://img.shields.io/badge/myipms--blacklist--clean-198011_IP-blue)
 ![openphish-clean](https://img.shields.io/badge/openphish--clean-1_IP-blue)
 ![spamhaus-drop-clean](https://img.shields.io/badge/spamhaus--drop--clean-1726_IP-blue)
@@ -37,26 +37,26 @@ Aggiornamento automatico delle liste pulite.
 
 | Lista | IP Totali | Badge |
 |-------|-----------:|--------|
-| `abuseipdb-s100-120d-clean.txt` | 353134 | ![abuseipdb-s100-120d-clean](https://img.shields.io/badge/abuseipdb--s100--120d--clean-353134_IP-blue) |
-| `abuseipdb-s100-14d-clean.txt` | 136381 | ![abuseipdb-s100-14d-clean](https://img.shields.io/badge/abuseipdb--s100--14d--clean-136381_IP-blue) |
-| `abuseipdb-s100-180d-clean.txt` | 448791 | ![abuseipdb-s100-180d-clean](https://img.shields.io/badge/abuseipdb--s100--180d--clean-448791_IP-blue) |
-| `abuseipdb-s100-1d-clean.txt` | 89081 | ![abuseipdb-s100-1d-clean](https://img.shields.io/badge/abuseipdb--s100--1d--clean-89081_IP-blue) |
-| `abuseipdb-s100-30d-clean.txt` | 163363 | ![abuseipdb-s100-30d-clean](https://img.shields.io/badge/abuseipdb--s100--30d--clean-163363_IP-blue) |
-| `abuseipdb-s100-365d-clean.txt` | 765742 | ![abuseipdb-s100-365d-clean](https://img.shields.io/badge/abuseipdb--s100--365d--clean-765742_IP-blue) |
-| `abuseipdb-s100-3d-clean.txt` | 96327 | ![abuseipdb-s100-3d-clean](https://img.shields.io/badge/abuseipdb--s100--3d--clean-96327_IP-blue) |
-| `abuseipdb-s100-60d-clean.txt` | 224027 | ![abuseipdb-s100-60d-clean](https://img.shields.io/badge/abuseipdb--s100--60d--clean-224027_IP-blue) |
-| `abuseipdb-s100-7d-clean.txt` | 115573 | ![abuseipdb-s100-7d-clean](https://img.shields.io/badge/abuseipdb--s100--7d--clean-115573_IP-blue) |
-| `abuseipdb-s100-90d-clean.txt` | 296630 | ![abuseipdb-s100-90d-clean](https://img.shields.io/badge/abuseipdb--s100--90d--clean-296630_IP-blue) |
-| `bitwire-inbound-clean.txt` | 3936650 | ![bitwire-inbound-clean](https://img.shields.io/badge/bitwire--inbound--clean-3936650_IP-blue) |
-| `blocklistde-all-clean.txt` | 22472 | ![blocklistde-all-clean](https://img.shields.io/badge/blocklistde--all--clean-22472_IP-blue) |
+| `abuseipdb-s100-120d-clean.txt` | 353746 | ![abuseipdb-s100-120d-clean](https://img.shields.io/badge/abuseipdb--s100--120d--clean-353746_IP-blue) |
+| `abuseipdb-s100-14d-clean.txt` | 137191 | ![abuseipdb-s100-14d-clean](https://img.shields.io/badge/abuseipdb--s100--14d--clean-137191_IP-blue) |
+| `abuseipdb-s100-180d-clean.txt` | 449372 | ![abuseipdb-s100-180d-clean](https://img.shields.io/badge/abuseipdb--s100--180d--clean-449372_IP-blue) |
+| `abuseipdb-s100-1d-clean.txt` | 91918 | ![abuseipdb-s100-1d-clean](https://img.shields.io/badge/abuseipdb--s100--1d--clean-91918_IP-blue) |
+| `abuseipdb-s100-30d-clean.txt` | 164065 | ![abuseipdb-s100-30d-clean](https://img.shields.io/badge/abuseipdb--s100--30d--clean-164065_IP-blue) |
+| `abuseipdb-s100-365d-clean.txt` | 766302 | ![abuseipdb-s100-365d-clean](https://img.shields.io/badge/abuseipdb--s100--365d--clean-766302_IP-blue) |
+| `abuseipdb-s100-3d-clean.txt` | 98080 | ![abuseipdb-s100-3d-clean](https://img.shields.io/badge/abuseipdb--s100--3d--clean-98080_IP-blue) |
+| `abuseipdb-s100-60d-clean.txt` | 224677 | ![abuseipdb-s100-60d-clean](https://img.shields.io/badge/abuseipdb--s100--60d--clean-224677_IP-blue) |
+| `abuseipdb-s100-7d-clean.txt` | 116614 | ![abuseipdb-s100-7d-clean](https://img.shields.io/badge/abuseipdb--s100--7d--clean-116614_IP-blue) |
+| `abuseipdb-s100-90d-clean.txt` | 297253 | ![abuseipdb-s100-90d-clean](https://img.shields.io/badge/abuseipdb--s100--90d--clean-297253_IP-blue) |
+| `bitwire-inbound-clean.txt` | 3980563 | ![bitwire-inbound-clean](https://img.shields.io/badge/bitwire--inbound--clean-3980563_IP-blue) |
+| `blocklistde-all-clean.txt` | 21768 | ![blocklistde-all-clean](https://img.shields.io/badge/blocklistde--all--clean-21768_IP-blue) |
 | `ciarmy-badguys-clean.txt` | 15000 | ![ciarmy-badguys-clean](https://img.shields.io/badge/ciarmy--badguys--clean-15000_IP-blue) |
 | `dshield-block-clean.txt` | 20 | ![dshield-block-clean](https://img.shields.io/badge/dshield--block--clean-20_IP-blue) |
 | `emergingthreats-block-clean.txt` | 1760 | ![emergingthreats-block-clean](https://img.shields.io/badge/emergingthreats--block--clean-1760_IP-blue) |
 | `feodo-block-clean.txt` | 5 | ![feodo-block-clean](https://img.shields.io/badge/feodo--block--clean-5_IP-blue) |
-| `firehol-level1-clean.txt` | 4601 | ![firehol-level1-clean](https://img.shields.io/badge/firehol--level1--clean-4601_IP-blue) |
-| `firehol-level2-clean.txt` | 15341 | ![firehol-level2-clean](https://img.shields.io/badge/firehol--level2--clean-15341_IP-blue) |
-| `firehol-level3-clean.txt` | 13072 | ![firehol-level3-clean](https://img.shields.io/badge/firehol--level3--clean-13072_IP-blue) |
-| `firehol-level4-clean.txt` | 163865 | ![firehol-level4-clean](https://img.shields.io/badge/firehol--level4--clean-163865_IP-blue) |
+| `firehol-level1-clean.txt` | 4600 | ![firehol-level1-clean](https://img.shields.io/badge/firehol--level1--clean-4600_IP-blue) |
+| `firehol-level2-clean.txt` | 15179 | ![firehol-level2-clean](https://img.shields.io/badge/firehol--level2--clean-15179_IP-blue) |
+| `firehol-level3-clean.txt` | 13613 | ![firehol-level3-clean](https://img.shields.io/badge/firehol--level3--clean-13613_IP-blue) |
+| `firehol-level4-clean.txt` | 163812 | ![firehol-level4-clean](https://img.shields.io/badge/firehol--level4--clean-163812_IP-blue) |
 | `myipms-blacklist-clean.txt` | 198011 | ![myipms-blacklist-clean](https://img.shields.io/badge/myipms--blacklist--clean-198011_IP-blue) |
 | `openphish-clean.txt` | 1 | ![openphish-clean](https://img.shields.io/badge/openphish--clean-1_IP-blue) |
 | `spamhaus-drop-clean.txt` | 1726 | ![spamhaus-drop-clean](https://img.shields.io/badge/spamhaus--drop--clean-1726_IP-blue) |
